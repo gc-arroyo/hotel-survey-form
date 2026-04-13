@@ -1,0 +1,48 @@
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body><h1 id="title">Guest Satisfaction Survey</h1>
+  <p id="description">Thank you for taking the time to complete thus survey. Your feedback help us to improve our plataform.</p>
+  <form id="survey-form">
+    <label for="name" id="name-label">Name</label>
+      <input type="text" id="name" required placeholder="Enter your name"> 
+     
+      <label for="email" id="email-label">Email</label>
+      <input type="email" id="email" required placeholder="exp@mail.com">
+
+      <label for="number"  id="number-label">Number</label>
+      <input type="number" id="number" required min="1" max="86" placeholder="#Room">
+      <p>How would you rate your overall stay at our hotel?</p>
+<select id="dropdown">
+  <option>Bad Experience</option>
+    <option>Normal Experience</option>
+    <option>Good Experience</option>
+    <option selected>Very Good Experience</option>
+</select>
+<p>What did you enjoy most about your stay with us?</p>
+<input type="radio"name="satisfaction" value="CS">Customer service</input>
+<input type="radio"name="satisfaction" value="clean">Room cleanliness</input>
+<input type="radio"name="satisfaction" value="location">Location</input>
+<input type="radio" name="satisfaction" value="food">Food y dining services</input>
+<input type="radio" name="satisfaction" value="money">Value for money</input>
+<input type="radio" name="satisfaction" value="Proces">Fast check-in / checkout process</input>
+<p>How satisfied are you with the hotel facilities and amenities?</p>
+<input type="checkbox" value="dissatisfied">Dissatisfied</input>
+<input type="checkbox" value="neutral">Neutral</input>
+<input type="checkbox" value="satisfied">Satisfied</input>
+<input type="checkbox" value="very good">Very satisfied</input>
+<p>We would appreciate any additional comments or suggestions you may have.</p>
+<textarea id="comments" placeholder="Any additional comments..."></textarea>
+<input id="submit" type="submit"></input>
+    </form>
+    </body>
+</html>
